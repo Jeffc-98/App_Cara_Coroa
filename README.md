@@ -1,17 +1,18 @@
-# app_cara_ou_coroa
+🪙 App Cara ou Coroa
+Um aplicativo simples e intuitivo desenvolvido em Flutter para simular o jogo de "Cara ou Coroa". O projeto foca na prática de navegação entre telas e passagem de dados, conceitos fundamentais do framework.
 
-A new Flutter project.
+🚀 Funcionalidades
+Sorteio Aleatório: Gera um resultado entre "Cara" ou "Coroa" utilizando a biblioteca dart:math.
 
-## Getting Started
+Navegação Dinâmica: Transição suave entre a tela inicial e a tela de resultado.
 
-This project is a starting point for a Flutter application.
+Passagem de Parâmetros: Envio do resultado sorteado da tela principal para a tela secundária via construtor.
 
-A few resources to get you started if this is your first Flutter project:
+Interface Responsiva: Layout adaptável para diferentes tamanhos de tela.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+🛠️ Tecnologias Utilizadas
+Flutter: Framework UI para desenvolvimento multiplataforma.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Dart: Linguagem de programação otimizada para apps.
+
+StatefulWidgets: Para gerenciamento de estado e interatividade.
